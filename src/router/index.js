@@ -1,14 +1,12 @@
 import { createRouter, createWebHistory } from "vue-router";
 import HomePage from "../components/HomePage/HomePage.vue";
-// import HomePageMob from "../components/HomePageMobile/HomePageMob.vue";
-// import TaskModule from "../components/Modules/TaskModule.vue";
-// import ProjectModule from "../components/Modules/ProjectModule.vue";
+import AboutUs from "../components/AboutUs.vue";
+import ContactUs from "../components/ContactUs.vue";
 
 const routes = [
   { path: "/", component: HomePage, name: "home" },
-  // { path: "/task-module", component: TaskModule, name: "task-module" },
-  // { path: "/project-module", component: ProjectModule, name: "project-module" },
-  // { path: "/people-module", component: PeopleModule, name: "people-module" }, 
+  { path: "/aboutus", component: AboutUs, name: "aboutus" },
+  { path: "/contactus", component: ContactUs, name: "contactus" },
 ];
 
 const router = createRouter({
